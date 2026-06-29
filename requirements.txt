@@ -1,0 +1,9 @@
+torch
+torchvision
+inference
+supervision
+opencv-python
+ultralytics
+python-dotenv
+roboflow
+tqdm

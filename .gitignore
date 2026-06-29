@@ -1,0 +1,20 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.pyc
+
+# Project data
+Aquarium-Combined-2/
+sam2_dataset/
+auto_annotated_masks/
+runs/
+student_segmentation_prediction.jpg
+
+# Weights
+*.pt
